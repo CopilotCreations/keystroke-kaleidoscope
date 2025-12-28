@@ -1,0 +1,31 @@
+# ASCII Fractal Mind-Meld - Python Dependencies
+# 
+# Core dependencies for the fractal generator application.
+# Install with: pip install -r requirements.txt
+
+# No external dependencies required for core functionality
+# The application uses only Python standard library modules:
+# - sys, os (system operations)
+# - time (timing and delays)
+# - threading (background rendering)
+# - signal (graceful shutdown)
+# - math (fractal calculations)
+# - dataclasses (data structures)
+# - collections (deque for sliding windows)
+# - abc (abstract base classes)
+# - enum (enumerations)
+# - typing (type hints)
+
+# Development and testing dependencies
+pytest>=7.0.0
+pytest-cov>=4.0.0
+pytest-mock>=3.10.0
+
+# Optional: Enhanced terminal handling (cross-platform)
+# windows-curses>=2.3.0; sys_platform == 'win32'
+
+# Code quality tools (development)
+flake8>=6.0.0
+black>=23.0.0
+mypy>=1.0.0
+isort>=5.12.0
